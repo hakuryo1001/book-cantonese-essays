@@ -145,6 +145,22 @@
   \secdef\@chapter\@schapter}
 \makeatother
 
+% Redefine \section to automatically wrap title content with \jcz{}
+\makeatletter
+\let\oldsection\section
+\renewcommand{\section}{%
+  \@ifnextchar[%
+    {\@sectionwithopt}%
+    {\@sectionnoopt}%
+}
+\newcommand{\@sectionwithopt}[2][]{%
+  \oldsection[#1]{\jcz{}#2}%
+}
+\newcommand{\@sectionnoopt}[1]{%
+  \oldsection{\jcz{}#1}%
+}
+\makeatother
+
 
 
 

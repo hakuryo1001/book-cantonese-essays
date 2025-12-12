@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  10 DEC 2025 15:16
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  11 DEC 2025 22:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1149,396 +1149,95 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 LaTeX Font Info:    Trying to load font information for U+msb on input line 1.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-Missing character: There is no  (U+E381) in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no  (U+E1E1) in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no  (U+E3EE) in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no  (U+E1ED) in font [lmroman10-regular]:mapping=tex-text;!
-Missing character: There is no  (U+E182) in font [lmroman10-regular]:mapping=tex-text;!
-
-Underfull \vbox (badness 2990) has occurred while \output is active []
-
-
-
-[1
-
-])
+))
 \tf@toc=\write5
 \openout5 = `cantonese-papers.toc'.
 
- (./chapters/8-other-reforms.tex
+ (./chapters/4-honzi.tex
 
-[2]
-Chapter 1.
-Missing character: There is no  (U+E381) in font [lmroman12-bold]:mapping=tex-text;!
-Missing character: There is no  (U+E1E1) in font [lmroman12-bold]:mapping=tex-text;!
-
-
-[3
+[1
 
 ]
+Chapter 1.
 
-[4]
+LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/bx/n' undefined
+(Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' instead on input line 4.
 
-[5]
+
+LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/bx/n' undefined
+(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 4.
+
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
+[2
+
+] [3]
+
+[4]
+
+[5]
+
 [6]
-Underfull \vbox (badness 5050) has occurred while \output is active []
-
-
 
 [7]
 
 [8]
+Underfull \hbox (badness 7832) in paragraph at lines 153--154
+[]\TU/BabelStoneHan(0)/b/n/10 我 第 一 次 留 意 到 似 乎 我 哋 對 真 理 嘅 理 解 有 啲 古 怪，|  係 我 開 始
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [9]
 
-LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/bx/n' undefined
-(Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' instead on input line 157.
-
-
-
 [10]
-Underfull \hbox (badness 1789) in paragraph at lines 292--292
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 292--292
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 292--292
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 292--292
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 292--292
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
-[]|\TU/BabelStoneHan(0)/m/n/7 虖 壬、|
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
-[]|\TU/BabelStoneHan(0)/m/n/7 虖 壬、|
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
-[]|\TU/BabelStoneHan(0)/m/n/7 虖 壬、|
- []
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [11]
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 意 忱，|
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 義 忱，|
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 言 忱，|
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
-Underfull \hbox (badness 1043) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
- []
-
-
-Underfull \hbox (badness 1789) in paragraph at lines 434--434
-[]|\TU/BabelStoneHan(0)/m/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
- []
-
-
-Underfull \hbox (badness 1342) in paragraph at lines 434--434
-\TU/BabelStoneHan(0)/m/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
- []
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [12]
-Overfull \vbox (261.946pt too high) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [13]
-Missing character: There is no  (U+E3EE) in font [lmroman12-bold]:mapping=tex-text;!
-Missing character: There is no  (U+E1ED) in font [lmroman12-bold]:mapping=tex-text;!
-Missing character: There is no  (U+E182) in font [lmroman12-bold]:mapping=tex-text;!
-
 
 [14]
 
 [15]
 
-[16]) (out/cantonese-papers.ind)
+[16]
+Missing character: There is no 😩 (U+1F629) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
 
-[17] (out/cantonese-papers.aux)
+
+[17]
+
+[18]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[19]
+
+[20]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[21]) (out/cantonese-papers.ind)
+
+[22] (out/cantonese-papers.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/08/05>
@@ -1549,12 +1248,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 32180 strings out of 473832
- 788491 string characters out of 5729481
- 1321881 words of memory out of 5000000
- 54673 multiletter control sequences out of 15000+600000
- 566305 words of font info for 98 fonts, out of 8000000 for 9000
+ 32249 strings out of 473832
+ 793152 string characters out of 5729481
+ 1290959 words of memory out of 5000000
+ 54740 multiletter control sequences out of 15000+600000
+ 566321 words of font info for 100 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 121i,19n,123p,548b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 121i,15n,123p,858b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/cantonese-papers.pdf (17 pages).
+Output written on out/cantonese-papers.pdf (22 pages).
