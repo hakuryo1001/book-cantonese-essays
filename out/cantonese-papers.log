@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  11 DEC 2025 23:44
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  13 DEC 2025 13:22
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1132,7 +1132,21 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
 )
 \c@lstlisting=\count398
+ (./cover/cover.tex
+LaTeX Font Info:    Calculating math sizes for size <40> on input line 19.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 19.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 19.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Overfull \hbox (12.1662pt too wide) in paragraph at lines 19--33
+ [] 
+ []
 
+)
 
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
 (Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 43.
@@ -1142,14 +1156,7 @@ LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
 LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n' undefined
 (Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' instead on input line 1.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 1.
-(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 1.
- (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
+
 
 [1
 
@@ -1157,13 +1164,15 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 [2]
 
-[3])
+[3]
+
+[4])
 \tf@toc=\write5
 \openout5 = `cantonese-papers.toc'.
 
  (./chapters/0-sample.tex
 
-[4]
+[5]
 Chapter 1.
 > Step: init table outer spec.
 > Step: parse table options.
@@ -1198,7 +1207,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[5
+[6
 
 ]
 > Step: init table outer spec.
@@ -1214,9 +1223,9 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[6]) (./chapters/2-hauzipong.tex
+[7]) (./chapters/2-hauzipong.tex
 
-[7]
+[8]
 Chapter 2.
 
 LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/bx/n' undefined
@@ -1231,32 +1240,30 @@ Underfull \vbox (badness 8019) has occurred while \output is active []
 
 
 
-[8
+[9
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[9]) (./chapters/3-jyutcitzi.tex
+[10]) (./chapters/3-jyutcitzi.tex
 
-[10]
+[11]
 Chapter 3.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[11
+[12
 
 ]
 
-[12]
+[13]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
-
-[13]
 
 [14]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1264,29 +1271,29 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [15]
-Underfull \vbox (badness 1348) has occurred while \output is active []
-
-
-
-[16]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[17]) (./chapters/4-honzi.tex
+[16]
 
-[18]
+[17]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[18]) (./chapters/4-honzi.tex
+
+[19]
 Chapter 4.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[19
+[20
 
-] [20]
-
-[21]
+] [21]
 
 [22]
 
@@ -1295,7 +1302,9 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 [24]
 
 [25]
-Underfull \hbox (badness 7832) in paragraph at lines 153--154
+
+[26]
+Underfull \hbox (badness 7832) in paragraph at lines 121--122
 []\TU/BabelStoneHan(0)/b/n/10 我 第 一 次 留 意 到 似 乎 我 哋 對 真 理 嘅 理 解 有 啲 古 怪，|  係 我 開 始
  []
 
@@ -1304,12 +1313,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[26]
-
 [27]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [28]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1322,92 +1326,95 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [30]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [31]
 
 [32]
 
 [33]
+
+[34]
 Missing character: There is no 😩 (U+1F629) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
 
 
-[34]
-
 [35]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [36]
-
-[37]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
+[37]
+
 [38]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[39]) (./chapters/5-random.tex
 
-[40]
+
+[39]
+
+[40]) (./chapters/5-random.tex
+
+[41]
 Chapter 5.
 
 
-[41
+[42
 
 ]
-
-[42]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[43]) (./chapters/6-romanization.tex
+[43]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[44]
+
+
+[44]) (./chapters/6-romanization.tex
+
+[45]
 Chapter 6.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[45
+[46
 
 ]
 
-[46]
+[47]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
-
-[47]
 
 [48]
-Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
-Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
-Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
-Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
-
 
 [49]
+Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
+Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
+Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
+Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
+
+
+[50]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[50]) (./chapters/7-cantonese.tex
+[51]) (./chapters/7-cantonese.tex
 
-[51]
+[52]
 Chapter 7.
 
 
-[52
+[53
 
 ]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[53]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -1458,137 +1465,149 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [63]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [64]
 
 [65]
 
 [66]
+
+[67]
 Missing character: There is no ̍ (U+030D) in font [./fonts/JyutcitziWithSourceHanSerifTCRegular.ttf]/OT:script=latn;language=dflt;!
 
 
-[67]
-
 [68]
+
+[69]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[69]) (./chapters/8-other-reforms.tex
+[70]) (./chapters/8-other-reforms.tex
 
-[70]
+[71]
 Chapter 8.
 
 
-[71
+[72
 
 ]
 
-[72]
-
 [73]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [74]
-Underfull \vbox (badness 5050) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [75]
+Underfull \vbox (badness 5050) has occurred while \output is active []
+
+
 
 [76]
 
 [77]
 
 [78]
-Underfull \hbox (badness 1789) in paragraph at lines 292--292
+
+[79]
+Underfull \hbox (badness 5217) in paragraph at lines 167--168
+[]\TU/BabelStoneHan(0)/b/n/10 我 就 話 喇，|  我 哋 再 應 該 引 入 嘅 野，|  有 至 少 兩 種：|  一、|  介 詞，|  姐
+ []
+
+
+Underfull \hbox (badness 1789) in paragraph at lines 300--300
 []|\TU/BabelStoneHan(0)/b/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 \TU/BabelStoneHan(0)/b/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
  []
 
 
-Underfull \hbox (badness 1342) in paragraph at lines 292--292
+Underfull \hbox (badness 1342) in paragraph at lines 300--300
 \TU/BabelStoneHan(0)/b/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
  []
 
 
-Underfull \hbox (badness 1043) in paragraph at lines 292--292
+Underfull \hbox (badness 1043) in paragraph at lines 300--300
 \TU/BabelStoneHan(0)/b/n/7 都 冇 發 展 過 出 嚟 嘅 \TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/7 Rule of
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 292--292
+Underfull \hbox (badness 1789) in paragraph at lines 300--300
 []|\TU/BabelStoneHan(0)/b/n/7 陳 方 安 生 都 講 過，|  大 英 帝 國
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 \TU/BabelStoneHan(0)/b/n/7 俾 我 哋 最 好 嘅 其 中 一 樣 野，|
  []
 
 
-Underfull \hbox (badness 1342) in paragraph at lines 292--292
+Underfull \hbox (badness 1342) in paragraph at lines 300--300
 \TU/BabelStoneHan(0)/b/n/7 就 係 千 年 所 謂 中 華 文 明 從 來
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 []|\TU/BabelStoneHan(0)/b/n/7 虖 壬、|
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 []|\TU/BabelStoneHan(0)/b/n/7 虖 壬、|
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 292--292
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 []|\TU/BabelStoneHan(0)/b/n/7 虖 壬、|
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[79]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [80]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [81]
 
 [82]
 
-[83]) (./chapters/9-others.tex
+[83]
 
 [84]
+
+[85]) (./chapters/9-others.tex
+
+[86]
 Chapter 9.
 
 
-[85
+[87
 
 ]
 
-[86]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[87]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
 [88]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[89]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[90]
 
 Package fontspec Info: 
 (fontspec)             Script 'CJK' not explicitly supported within font
@@ -1610,45 +1629,45 @@ Package fontspec Info:
 
 
 
-[89]
-
-[90]
-
 [91]
 
 [92]
 
 [93]
+
+[94]
+
+[95]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[94]) (./chapters/10-epigrams.tex
+[96]) (./chapters/10-epigrams.tex
 
-[95]
+[97]
 Chapter 10.
 
 
-[96
+[98
 
 ]
 
-[97]) (./chapters/11-putonghua.tex
+[99]) (./chapters/11-putonghua.tex
 
-[98]
+[100]
 Chapter 11.
 
 
-[99
+[101
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[100]) (out/cantonese-papers.ind)
+[102]) (out/cantonese-papers.ind)
 
-[101] (out/cantonese-papers.aux)
+[103] (out/cantonese-papers.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/08/05>
@@ -1659,12 +1678,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 33282 strings out of 473832
- 845534 string characters out of 5729481
- 1349079 words of memory out of 5000000
- 55732 multiletter control sequences out of 15000+600000
- 570101 words of font info for 116 fonts, out of 8000000 for 9000
+ 33328 strings out of 473832
+ 846586 string characters out of 5729481
+ 1349370 words of memory out of 5000000
+ 55765 multiletter control sequences out of 15000+600000
+ 574795 words of font info for 141 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  121i,20n,123p,1176b,1294s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/cantonese-papers.pdf (101 pages).
+Output written on out/cantonese-papers.pdf (103 pages).
