@@ -1,38 +1,34 @@
-\thispagestyle{empty} % no page numbers
-% Ruby above (standard ruby)
-\newcommand{\rubyabovehigh}[3][0.4ex]{%
-  \ruby{#2}{\raisebox{#1}{#3}}%
-}
-
-% Ruby below
-\newcommand{\rubybelow}[2]{%
-  \underruby{#1}{#2}%
-}
+\thispagestyle{empty}
 
 \begin{center}
-    % Title block with vertical spacing
-    \vspace*{2cm}
+\vspace*{2cm}
 
-    
-    {
-        \fontsize{40pt}{20pt}\selectfont
-    \begin{tabular}{c@{\hspace{0.3cm}}c}
-        
-        \rubyabovehigh[0.4ex]{噏}{爻十}
-        \rubyabovehigh[0.4ex]{吓}{亾乍}
-        \rubyabovehigh[0.4ex]{粵}{央乙}
-        \rubyabovehigh[0.4ex]{文}{文云}
-        \rubyabovehigh[0.4ex]{點}{大欠}
-        \rubyabovehigh[0.4ex]{搞}{丩丂}
-        \rubyabovehigh[0.4ex]{落}{力乇}
-        \rubyabovehigh[0.4ex]{去}{亾句}
-        
-        
-    \end{tabular}
-    }
-    \vfill
-    
-    \vspace*{2cm}
+% Kanji + left/right furigana layout
+% Calculate vertical offset to center furigana (21pt) with kanji (72pt)
+% Offset = (kanji_height - furigana_height) / 2 ≈ 29pt
+\newcommand{\furiganaoffset}{20pt}
+\begin{tabular}{c c c}
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont 󱛍} &
+  {\fontsize{72pt}{72pt}\selectfont 粵} &
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont
+    \begin{tabular}{c}え\\つ\end{tabular}}
+  \\[1cm]
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont 󰖷} &
+  {\fontsize{72pt}{72pt}\selectfont 文} &
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont
+    \begin{tabular}{c}ぶ\\ん\end{tabular}}
+  \\[1cm]
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont 󱟩} &
+  {\fontsize{72pt}{72pt}\selectfont 改} &
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont
+    \begin{tabular}{c}か\\い\end{tabular}}
+  \\[1cm]
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont 󱜕} &
+  {\fontsize{72pt}{72pt}\selectfont 革} &
+  \raisebox{\furiganaoffset}{\fontsize{21pt}{21pt}\selectfont
+    \begin{tabular}{c}か\\く\end{tabular}}
+\end{tabular}
+
+\vfill
+\vspace*{2cm}
 \end{center}
-
-

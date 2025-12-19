@@ -24,6 +24,7 @@
 \contentsline {section}{\jcz {}親，簡體字是個好東西}{36}{}%
 \contentsline {section}{\jcz {}漢字係死定㗎啦}{38}{}%
 \contentsline {section}{\jcz {}粵切字應該整多啲傳統漢字冇嘅義符，畀我地文字裏面嘅兆物觀同漢字嘅兆物觀疏遠，乃至獨立}{40}{}%
+\contentsline {section}{\jcz {}「麥當勞」正字應為「䘑鼞獿」}{41}{}%
 \contentsline {chapter}{\numberline {5}雜論}{42}{}%
 \contentsline {section}{\jcz {}揶揄粵字改革}{42}{}%
 \contentsline {section}{\jcz {}康德講過}{42}{}%
